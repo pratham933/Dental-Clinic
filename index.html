@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Dental Care | Premium Smile Studio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top shadow-sm" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#">ELITE<span>DENTAL</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">The Clinic</a></li>
+                    <li class="nav-item"><a class="btn btn-premium ms-lg-3" data-bs-toggle="modal" data-bs-target="#appointmentModal" href="#">Book Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section d-flex align-items-center">
+        <div class="container text-center" data-aos="fade-up" data-aos-duration="1000">
+            <h1 class="display-3">Experience Modern <br> <span class="text-gold">Dental Luxury</span></h1>
+            <p class="lead">Personalized care with state-of-the-art technology.</p>
+            <div class="mt-4">
+                <a href="#services" class="btn btn-outline-light btn-lg px-4 me-2 mb-3">Our Services</a>
+                <a href="#" class="btn btn-premium btn-lg px-4 mb-3" data-bs-toggle="modal" data-bs-target="#appointmentModal">Get Started</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">Exclusive Services</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="service-card text-center p-4">
+                        <div class="icon-box mb-3">🦷</div>
+                        <h4>Cosmetic Dentistry</h4>
+                        <p>Get the perfect Hollywood smile with our premium veneers.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="service-card text-center p-4 active">
+                        <div class="icon-box mb-3">✨</div>
+                        <h4>Teeth Whitening</h4>
+                        <p>Advanced laser technology for a brighter smile in 60 mins.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="service-card text-center p-4">
+                        <div class="icon-box mb-3">💎</div>
+                        <h4>Dental Implants</h4>
+                        <p>Permanent solutions for missing teeth with luxury care.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80"
+                        alt="Clinic Interior" class="img-fluid rounded-0 shadow-lg border-gold-left">
+                </div>
+                <div class="col-lg-6 ps-lg-5" data-aos="fade-left">
+                    <h2 class="section-title text-start mt-5">The Clinic</h2>
+                    <div class="title-underline ms-0"></div>
+                    <p class="lead mt-4">Hamara clinic sirf ek dental center nahi, ek luxury wellness space hai.</p>
+                    <p>Hum use karte hain world-class technology aur 7-star hospitality taaki aapko pain-free treatment
+                        mile. Hamare yahan har patient ko ek VIP experience milta hai.</p>
+                    <ul class="list-unstyled mt-4">
+                        <li><i class="text-gold">✔</i> Fully Sterilized Environment</li>
+                        <li><i class="text-gold">✔</i> International Dental Standards</li>
+                        <li><i class="text-gold">✔</i> Private Treatment Suites</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="bookModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 rounded-0">
+                <div class="modal-header border-0 bg-navy text-white">
+                    <h5 class="modal-title">Request an Appointment</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form id="whatsappForm">
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" id="userName" class="form-control rounded-0"
+                                placeholder="Enter your name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Select Service</label>
+                            <select id="userSub" class="form-select rounded-0">
+                                <option value="Cosmetic Dentistry">Cosmetic Dentistry</option>
+                                <option value="Teeth Whitening">Teeth Whitening</option>
+                                <option value="Dental Implants">Dental Implants</option>
+                                <option value="Check-up">General Check-up</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Preferred Date</label>
+                            <input type="date" id="userDate" class="form-control rounded-0" required>
+                        </div>
+                        <button type="submit" class="btn btn-premium w-100 py-3 mt-2">Send to WhatsApp</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section>
+        <div class="modal fade" id="appointmentModal" tabindex="-1" aria-labelledby="appointmentModalLabel"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content border-0 shadow-lg">
+                    <div class="modal-header bg-navy text-white py-4">
+                        <h5 class="modal-title px-3" id="appointmentModalLabel">Book Your Premium Visit</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                            aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body p-4">
+                        <form id="bookingForm">
+                            <div class="mb-3">
+                                <label class="form-label small text-uppercase fw-bold">Full Name</label>
+                                <input type="text" id="name" class="form-control custom-input"
+                                    placeholder="Enter your full name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label small text-uppercase fw-bold">Select Treatment</label>
+                                <select id="treatment" class="form-select custom-input" required>
+                                    <option value="" selected disabled>Choose a service</option>
+                                    <option value="Cosmetic Dentistry">Cosmetic Dentistry</option>
+                                    <option value="Teeth Whitening">Teeth Whitening</option>
+                                    <option value="Dental Implants">Dental Implants</option>
+                                    <option value="General Consultation">General Consultation</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label small text-uppercase fw-bold">Preferred Date</label>
+                                <input type="date" id="date" class="form-control custom-input" required>
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label small text-uppercase fw-bold">Message (Optional)</label>
+                                <textarea id="userMsg" class="form-control custom-input" rows="2"
+                                    placeholder="Any specific requirements?"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-premium w-100 py-3 fw-bold">CONFIRM ON
+                                WHATSAPP</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,145 @@
+:root {
+    --gold: #D4AF37;
+    --navy: #0A192F;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    overflow-x: hidden;
+}
+
+h1, h2, .navbar-brand {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Navbar Customization */
+.navbar {
+    background: rgba(255, 255, 255, 0.95);
+    transition: 0.4s;
+}
+
+.navbar-brand span {
+    color: var(--gold);
+    font-weight: bold;
+}
+
+.nav-link {
+    color: var(--navy);
+    font-weight: 500;
+}
+
+/* Hero Section with Parallax effect */
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: var(--white);
+}
+
+.text-gold { color: var(--gold); }
+
+/* Buttons */
+.btn-premium {
+    background-color: var(--gold);
+    color: white;
+    border-radius: 0;
+    padding: 10px 25px;
+    transition: 0.3s;
+}
+
+.btn-premium:hover {
+    background-color: #b8962d;
+    transform: translateY(-3px);
+}
+
+/* Service Cards with Focus & Hover */
+.service-card {
+    background: white;
+    border: 1px solid #eee;
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+
+.service-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    border-top: 5px solid var(--gold);
+}
+
+.icon-box {
+    font-size: 3rem;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.title-underline {
+    height: 3px;
+    width: 60px;
+    background: var(--gold);
+    margin: 15px auto;
+}
+
+.bg-navy { background-color: var(--navy); }
+
+.border-gold-left {
+    border-left: 8px solid var(--gold);
+}
+
+.modal-content {
+    box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--gold);
+    box-shadow: none;
+}
+
+/* Modal text and layout refinements */
+.modal-body label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--navy);
+}
+
+#about p {
+    line-height: 1.8;
+    color: #666;
+}
+
+.bg-navy { background-color: #0A192F; }
+
+.custom-input {
+    border: 1px solid #e0e0e0;
+    border-radius: 0;
+    padding: 12px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.custom-input:focus {
+    border-color: #D4AF37; /* Gold focus */
+    box-shadow: none;
+    background-color: #fffaf0;
+}
+
+.modal-content {
+    border-radius: 0; /* Premium sharp edges */
+}
+
+/* Modal animation */
+.modal.fade .modal-dialog {
+    transform: scale(0.9);
+    transition: transform 0.3s ease-out;
+}
+.modal.show .modal-dialog {
+    transform: scale(1);
+}
