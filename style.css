@@ -7,8 +7,13 @@
 body {
     font-family: 'Poppins', sans-serif;
     color: #333;
-    overflow-x: hidden;
+    overflow-x: hidden !important;
 }
+
+html{
+    overflow-x: hidden !important;
+}
+
 
 h1, h2, .navbar-brand {
     font-family: 'Playfair Display', serif;
@@ -86,3 +91,4 @@ h1, h2, .navbar-brand {
     background: var(--gold);
     margin: 15px auto;
 }
+
